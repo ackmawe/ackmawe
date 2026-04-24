@@ -1,4 +1,9 @@
-## Hi there 👋
+Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is ackmawe
+================================================================================================================================
+
+Passionate about the logic behind code. I enjoy hopping between languages and exploring new tech stacks just for the fun of it.
+
+*   🌍  I'm based in Lusaka, Zambia
 
 <!--
 **ackmawe/ackmawe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
